@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orca 协作小组"
+  short_description: "Route company GPT work and personal GPT image generation"
+  default_prompt: "用 $orca-review-team 处理任务，按新分工调用 GPT。"
