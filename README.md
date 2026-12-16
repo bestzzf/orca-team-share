@@ -6,7 +6,7 @@ Orca 是一个开源桌面工具，可以在同一个窗口里用不同 AI 做�
 
 ## 下载与安装
 
-1. 在发布页下载完整 ZIP 并解压。里面有独立的账号安装 Markdown，以及可安装的 Gemini 与 GPT 协作 Skill。[下载分享包](https://github.com/bestzzf/orca-team-share/releases/latest)
+1. 在发布页下载完整 ZIP 并解压。里面有独立的账号安装 Markdown，以及可安装的 Gemini 与 GPT 协作 Skill。[下载分享包](https://github.com/bestzzf/orca-team-share/releases/latest),orca如何配置可以走官方的链接，不清楚也可以在抖音搜索教程视频，这里不赘述。
 2. 把账号安装 Markdown 交给能操作本机的 AI，发「按本文配置 Orca 个人 ChatGPT 图形聊天，验证个人和公司两个入口」。指南适用于 Windows。账号登录和浏览器授权由你本人完成。[账号接入指南](orca-account-setup.md)
 3. 把整个 `orca-review-team` 文件夹放进目标项目的 `.agents/skills/`。在 Orca 的公司 Codex 图形聊天选 Gemini 4 Carbon，发「用 `$orca-review-team` 审查当前改动」。[协作 Skill](orca-review-team/SKILL.md)
 
